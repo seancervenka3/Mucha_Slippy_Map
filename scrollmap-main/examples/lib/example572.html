@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- EDIT: Browser tab title -->
+    <title>Alphonse Mucha Inspired Slippy Map</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ScrollMapper stylesheet: Leave unchanged -->
+    <link rel="stylesheet" href="../dist/scrollmap.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda&display=swap" rel="stylesheet">
+
+    <!-- EDIT: General webpage appearance -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Bodoni Moda', Georgia, serif;
+            background-color: #E4DBC5;
+            color: #5C3924;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .background-transparent {
+            background-color: rgba(228,219,197,0.9);
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="content">
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 1: TITLE PAGE                    -->
+        <!-- Displays a full-screen background image  -->
+        <!-- EDIT: Background image, title and author -->
+        <!-- ======================================= -->
+
+        <div class="row" style="background-image:url('Global Scene.png'); background-size:cover; background-position:center;">
+
+            <div class="center title">
+
+                <h1>Alphonse Mucha Inspired Slippy Map</h1>
+
+                <p class="author">Sean Cervenka</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 2: INTRODUCTION                  -->
+        <!-- Displays a centered text block           -->
+        <!-- EDIT: Heading and introductory paragraph -->
+        <!-- ======================================= -->
+
+        <div class="row">
+
+            <div class="center">
+
+                <h2>&lt;ADDHEADING&gt;</h2>
+
+                <p>&lt;ADDTEXT&gt;</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 3: INSPIRATION BOARD             -->
+        <!-- Displays text followed by a large image  -->
+        <!-- EDIT: Heading, description and image     -->
+        <!-- ======================================= -->
+
+        <div class="row">
+
+            <div class="center-wide">
+
+                <h2>&lt;ADDHEADING&gt;</h2>
+
+                <p>&lt;ADDTEXT&gt;</p>
+
+                <img class="fit"
+                     src="img/<ADDIMAGE>.png"
+                     alt="Inspiration board">
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 4: DESIGN SPECIFICATION SHEET    -->
+        <!-- Displays design documentation            -->
+        <!-- EDIT: Heading, description and image     -->
+        <!-- ======================================= -->
+
+        <div class="row">
+
+            <div class="center-wide">
+
+                <h2>&lt;ADDHEADING&gt;</h2>
+
+                <p>&lt;ADDTEXT&gt;</p>
+
+                <img class="fit"
+                     src="img/<ADDIMAGE>.png"
+                     alt="Design specification sheet">
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 5: SIDE-BY-SIDE IMAGE AND TEXT   -->
+        <!-- Displays text on left and image on right -->
+        <!-- Duplicate this section for more examples -->
+        <!-- EDIT: Heading, description and image     -->
+        <!-- ======================================= -->
+
+        <div class="row">
+
+            <div class="left">
+
+                <h2>&lt;ADDHEADING&gt;</h2>
+
+                <p class="vert-center">&lt;ADDTEXT&gt;</p>
+
+            </div>
+
+            <div class="right-inline">
+
+                <img class="fit"
+                     src="img/<ADDIMAGE>.png"
+                     alt="Design example">
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 6: GEOGRAPHIC COMPARISON         -->
+        <!-- Interactive slideshow of four locations  -->
+        <!-- EDIT: Images and captions for each slide -->
+        <!-- ======================================= -->
+
+        <div class="row">
+
+            <div class="center-wide">
+
+                <h2>&lt;ADDHEADING&gt;</h2>
+
+                <p>&lt;ADDTEXT&gt;</p>
+
+                <div class="slideshow-container">
+
+
+                    <!-- Location 1 -->
+
+                    <div class="slide">
+
+                        <img src="img/<ADDLOCATION1>.png">
+
+                        <p class="caption">&lt;ADDCAPTION1&gt;</p>
+
+                    </div>
+
+
+                    <!-- Location 2 -->
+
+                    <div class="slide">
+
+                        <img src="img/<ADDLOCATION2>.png">
+
+                        <p class="caption">&lt;ADDCAPTION2&gt;</p>
+
+                    </div>
+
+
+                    <!-- Location 3 -->
+
+                    <div class="slide">
+
+                        <img src="img/<ADDLOCATION3>.png">
+
+                        <p class="caption">&lt;ADDCAPTION3&gt;</p>
+
+                    </div>
+
+
+                    <!-- Location 4 -->
+
+                    <div class="slide">
+
+                        <img src="img/<ADDLOCATION4>.png">
+
+                        <p class="caption">&lt;ADDCAPTION4&gt;</p>
+
+                    </div>
+
+
+                    <!-- Slideshow arrows: Leave unchanged -->
+
+                    <a class="prev">&#10094;</a>
+                    <a class="next">&#10095;</a>
+
+
+                    <!-- Slideshow indicators -->
+                    <!-- One dot for each slide -->
+
+                    <div class="slideshow-dots">
+
+                        <span class="dot" id="1"></span>
+                        <span class="dot" id="2"></span>
+                        <span class="dot" id="3"></span>
+                        <span class="dot" id="4"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 7: MULTISCALE COMPARISON         -->
+        <!-- Changes background images as you scroll -->
+        <!-- Each image corresponds to a text block   -->
+        <!-- EDIT: Four screenshots and descriptions  -->
+        <!-- ======================================= -->
+
+        <div class="scroll-container">
+
+
+            <!-- Background images -->
+            <!-- data-slide specifies when images change -->
+            <!-- Only the first image starts visible -->
+
+            <div class="background-item">
+
+                <!-- Global scale -->
+
+                <img src="img/<ADDGLOBALIMAGE>.png"
+                     data-slide="1"
+                     class="fill">
+
+
+                <!-- Regional scale -->
+
+                <img src="img/<ADDREGIONALIMAGE>.png"
+                     data-slide="2"
+                     class="fill hidden">
+
+
+                <!-- Metropolitan scale -->
+
+                <img src="img/<ADDURBANIMAGE>.png"
+                     data-slide="3"
+                     class="fill hidden">
+
+
+                <!-- Local scale -->
+
+                <img src="img/<ADDLOCALIMAGE>.png"
+                     data-slide="4"
+                     class="fill hidden">
+
+            </div>
+
+
+            <!-- Foreground text blocks -->
+            <!-- These scroll over the background maps -->
+
+            <div class="foreground-item no-event">
+
+
+                <!-- Global scale description -->
+
+                <div class="row">
+
+                    <div class="center background-transparent">
+
+                        <h2>Global Scale</h2>
+
+                        <p class="no-margin">&lt;ADDTEXT&gt;</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Regional scale description -->
+
+                <div class="row">
+
+                    <div class="left background-transparent">
+
+                        <h2>Regional Scale</h2>
+
+                        <p class="no-margin">&lt;ADDTEXT&gt;</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Metropolitan scale description -->
+
+                <div class="row">
+
+                    <div class="right background-transparent">
+
+                        <h2>Metropolitan Scale</h2>
+
+                        <p class="no-margin">&lt;ADDTEXT&gt;</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Local scale description -->
+
+                <div class="row">
+
+                    <div class="left background-transparent">
+
+                        <h2>Local Scale</h2>
+
+                        <p class="no-margin">&lt;ADDTEXT&gt;</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 8: INTERACTIVE MAP               -->
+        <!-- Embeds your completed map.html file      -->
+        <!-- EDIT: Heading and description            -->
+        <!-- No additional Mapbox token necessary     -->
+        <!-- ======================================= -->
+
+        <div class="row sm-margin">
+
+            <div class="center-wide">
+
+                <h2>&lt;ADDHEADING&gt;</h2>
+
+                <p>&lt;ADDTEXT&gt;</p>
+
+                <iframe src="../map.html"
+                        class="full-width"
+                        style="height:650px; border:none;"
+                        allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+
+        <!-- ======================================= -->
+        <!-- SECTION 9: CREDITS AND SOURCES           -->
+        <!-- Lists author, data and artwork sources   -->
+        <!-- EDIT: Author and source information      -->
+        <!-- ======================================= -->
+
+        <div class="row no-margin">
+
+            <div class="center">
+
+                <div class="credits">
+
+                    <hr>
+
+                    <p><b>Credits</b></p>
+
+                    <p>Cartography: &lt;ADDAUTHOR&gt;</p>
+
+                    <p>Artistic inspiration: Alphonse Mucha</p>
+
+                    <p>Map created with Mapbox Studio</p>
+
+                    <p>Map data: Mapbox and OpenStreetMap</p>
+
+                    <p>Artwork sources: &lt;ADDSOURCES&gt;</p>
+
+                    <p>&lt;ADDCOURSEINFORMATION&gt;</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- ScrollMapper JavaScript: Leave unchanged -->
+
+    <script src="../dist/scrollmap.js"></script>
+
+</body>
+</html>

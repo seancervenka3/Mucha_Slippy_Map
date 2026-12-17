@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Artistic Inspiration</title>
+
+    
+    <link rel="stylesheet" href="site.css">
+
+    <style>
+
+        /* GENERAL PAGE APPEARANCE */
+        body {
+            margin: 0;
+            background-color: #E4DBC5;
+            color: #5C3924;
+            font-family: Georgia, serif;
+        }
+
+        /* PAGE HEADING */
+        h1 {
+            font-size: 48px;
+            font-weight: normal;
+        }
+
+        .page-heading {
+            margin: 50px 8%;
+        }
+
+        /* THREE PAINTING GALLERY */
+        .inspiration-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr 1fr;
+            align-items: end;
+            gap: 35px;
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        .inspiration-gallery figure {
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+            text-align: center;
+        }
+
+        .inspiration-gallery figure img {
+            display: block;
+            width: 100%;
+            height: 450px;
+            object-fit: contain;
+            object-position: bottom;
+        }
+
+        .inspiration-gallery figcaption {
+            font-size: 16px;
+            font-style: italic;
+            margin-top: 12px;
+        }
+
+        /* ALPHONSE MUCHA SECTION */
+        .mucha-style {
+            width: 90%;
+            max-width: 1300px;
+            margin: 100px auto 80px;
+        }
+
+        /* SHORT CENTERED DIVIDER */
+        .mucha-divider {
+            width: 128px;
+            margin: 0 auto 60px;
+            border: none;
+            border-top: 1px solid #A99577;
+        }
+
+        /* SECTION TITLE */
+        .mucha-style h2 {
+            font-size: 42px;
+            font-weight: normal;
+            text-align: center;
+            margin: 0 0 45px;
+        }
+
+        /* TWO-COLUMN LAYOUT */
+        .mucha-content {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+            gap: 55px;
+            align-items: start;
+        }
+
+        /* LEFT COLUMN: DESCRIPTION */
+        .mucha-text {
+            min-width: 0;
+        }
+
+        .mucha-text p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin: 0;
+            text-align: left;
+        }
+
+        /* RIGHT COLUMN: PORTRAIT */
+        .mucha-portrait {
+            margin: 0;
+            text-align: center;
+        }
+
+        .mucha-portrait img {
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        /* PORTRAIT CAPTION */
+        .mucha-portrait figcaption {
+            font-size: 15px;
+            font-style: italic;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        /* MOBILE LAYOUT */
+        @media (max-width: 700px) {
+
+            .inspiration-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .inspiration-gallery figure img {
+                height: auto;
+            }
+
+            .mucha-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .mucha-style h2 {
+                font-size: 32px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!--PAGE HEADING-->
+    <div class="page-heading">
+        <a href="index.html">← Home</a>
+        <h1>Artistic Inspiration</h1>
+    </div>
+
+
+    <!--THREE PAINTINGS-->
+    <section class="inspiration-gallery">
+
+        <!-- LEFT PAINTING -->
+        <figure>
+            <img src="img/inspo2.png"
+                 alt="Byzantine Head: The Blonde">
+
+            <figcaption>
+                Alphonse Mucha, Byzantine Head: The Blonde, 1897
+            </figcaption>
+        </figure>
+
+        <!--CENTER PAINTING-->
+        <figure class="featured-painting">
+            <img src="img/inspo 1.png"
+                 alt="Byzantine">
+
+            <figcaption>
+                Alphonse Mucha, Byzantine, 1900
+            </figcaption>
+        </figure>
+
+        <!--RIGHT PAINTING-->
+        <figure>
+            <img src="img/inspo 3.png"
+                 alt="Art Nouveau floral design">
+
+            <figcaption>
+                Alphonse Mucha, 1901-1902
+            </figcaption>
+        </figure>
+
+    </section>
+
+
+    <!--ALPHONSE MUCHA & ART NOUVEAU-->
+    <section class="mucha-style">
+
+        <!-- SHORT HORIZONTAL DIVIDER -->
+        <hr class="mucha-divider">
+
+        <!-- SECTION TITLE -->
+        <h2>Alphonse Mucha &amp; Art Nouveau</h2>
+
+        <!-- TEXT AND PORTRAIT SIDE BY SIDE -->
+        <div class="mucha-content">
+
+            <!-- LEFT: YOUR DESCRIPTION -->
+            <div class="mucha-text">
+                <p>
+                    Alphonse Mucha was an artist that created many
+                    paintings and posters during his life from 1860-1939.
+                    Born into the Austrian Empire, in modern day Czechia,
+                    many of his works eventually depicted the
+                    deconstruction of the empire into independent states.
+                    His most proud work, the Slav Epic was a series of
+                    over 20 paintings illustrating Slav history and
+                    establishing national identity. Prior to that, he
+                    attended schooling in Paris, where he adopted the
+                    art nouveau style to his own pieces. Above, the
+                    three pieces selected all illustrate this style
+                    through the flowing lines, mute colors, subtle
+                    textures, and floral elements. Explore the map by
+                    starting in Prague, Mucha’s longtime home, and see
+                    how the colors, points, and labels recreate his
+                    artistic choices from a century ago.
+                </p>
+            </div>
+
+            <!--RIGHT: ALPHONSE MUCHA PORTRAIT-->
+            <figure class="mucha-portrait">
+
+                <img src="img/mucha_img.png"
+                     alt="Portrait of Alphonse Mucha">
+
+                <figcaption>
+                    Alphonse Mucha (1860–1939)
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

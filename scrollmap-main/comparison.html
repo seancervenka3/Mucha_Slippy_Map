@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Map Comparisons</title>
+
+    <style>
+
+        /* General page appearance */
+        body {
+            margin: 0;
+            background-color: #E4DBC5;
+            color: #5C3924;
+            font-family: Georgia, serif;
+        }
+
+        /* Page heading */
+        .page-heading {
+            background-color: #D6CAA7;
+            text-align: center;
+            padding: 40px;
+            margin: 15px 5%;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: normal;
+        }
+
+        h2 {
+            font-size: 32px;
+            font-weight: normal;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        a {
+            color: #5C3924;
+        }
+
+        /* Section layout */
+        .comparison-section {
+            width: 84%;
+            max-width: 1400px;
+            margin: 70px auto;
+        }
+
+        /* Slideshow container */
+        .gallery {
+            position: relative;
+            width: 100%;
+        }
+
+        .map-slide {
+            display: none;
+        }
+
+        .map-slide.active {
+            display: block;
+        }
+
+        /* Map images */
+        .map-slide img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 75vh;
+            object-fit: contain;
+        }
+
+        /* Image captions */
+        .map-caption {
+            text-align: center;
+            font-style: italic;
+            font-size: 18px;
+            margin-top: 15px;
+        }
+
+        /* Slideshow navigation */
+        .previous, .following {
+            position: absolute;
+            top: 45%;
+            transform: translateY(-50%);
+            background-color: #D6CAA7;
+            color: #5C3924;
+            border: 1px solid #A99577;
+            padding: 12px 18px;
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        .previous {
+            left: 0;
+        }
+
+        .following {
+            right: 0;
+        }
+
+        .previous:hover, .following:hover {
+            background-color: #BEB392;
+        }
+
+        /* Slideshow indicators */
+        .indicators {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .indicator {
+            width: 12px;
+            height: 12px;
+            padding: 0;
+            border: none;
+            border-radius: 50%;
+            background-color: #BEB392;
+            cursor: pointer;
+        }
+
+        .indicator.active {
+            background-color: #5C3924;
+        }
+
+        /* Short horizontal divider */
+        .section-divider {
+            width: 100px;
+            border: none;
+            border-top: 1px solid #A99577;
+            margin: 70px 8%;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #D6CAA7;
+            padding: 35px 8%;
+            margin-top: 80px;
+        }
+
+        footer p {
+            margin: 4px 0;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- PAGE TITLE -->
+    <header class="page-heading">
+        <a href="index.html">← Home</a>
+        <h1>Map Comparisons</h1>
+    </header>
+
+
+    <!-- SECTION 1: GEOGRAPHIC COMPARISON        -->
+  =
+
+    <section class="comparison-section">
+
+        <h2>Geographic Comparison</h2>
+
+        <p>
+           The four geographic locations selected for this comparison are: Madison Wisconsin, Tokyo, Japan, Nairobi, Kenya, and The Strait of Gibraltar. Starting in Madison, key locations like the Isthmus, Picnic Point, and Capital Square are all visible. In this scene, the contrast from the lakes and parks illustrates their contrast at a local scale. Moving to Tokyo, this scene shows the organization of an extremely dense transportation network. With the tunnels and motorways all overlapping and cutting through the city, this picture shows how complexity can still be stylized into an understanding form. In Nairobi, the emphasis is on the buildings and their subtle, but noticeable, color scheme. Even with buildings everywhere, the color limits their visual impact on the map viewer. Finally moving to the last geographic location, the Strait of Gibraltar, this location is unique because of its importance to global shipping. On the map, it is a good place to also show coastlines and geographic features on a local scale. 
+        </p>
+
+        <div class="gallery">
+
+            <!-- Madison -->
+            <div class="map-slide active">
+                <img src="img/Madison.png" alt="Madison">
+                <p class="map-caption">
+                    Madison, Wisconsin
+                </p>
+            </div>
+
+            <!-- Tokyo -->
+            <div class="map-slide">
+                <img src="img/Tokyo.png" alt="Tokyo">
+                <p class="map-caption">
+                    Tokyo, Japan
+                </p>
+            </div>
+
+            <!-- Nairobi -->
+            <div class="map-slide">
+                <img src="img/Nairobi.png" alt="Nairobi">
+                <p class="map-caption">
+                    Nairobi, Kenya
+                </p>
+            </div>
+
+            <!-- Strait of Gibraltar -->
+            <div class="map-slide">
+                <img src="img/Straight_of_Girbralter.png"
+                     alt="Strait of Gibraltar">
+                <p class="map-caption">
+                    Strait of Gibraltar
+                </p>
+            </div>
+
+            <!-- Navigation arrows -->
+            <button class="previous" aria-label="Previous map">
+                &#10094;
+            </button>
+
+            <button class="following" aria-label="Next map">
+                &#10095;
+            </button>
+
+            <!-- Navigation dots -->
+            <div class="indicators">
+                <button class="indicator active" aria-label="Slide 1"></button>
+                <button class="indicator" aria-label="Slide 2"></button>
+                <button class="indicator" aria-label="Slide 3"></button>
+                <button class="indicator" aria-label="Slide 4"></button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DIVIDER BETWEEN SECTIONS -->
+    <hr class="section-divider">
+
+
+    <section class="comparison-section">
+
+        <h2>Comparison by Scale</h2>
+
+        <p>
+            The comparison by scale slowly shows the progression of information and stylistic options as the scene becomes more localized. In the first image, the image shows a large portion of the globe. Here, only land cover, countries, and a few major cities are visible. Zooming in a little to the regional scale, major roadways begin to render in. Following these roadways, major cities also start to come into view. At the urban scale, much more information is visible. From transit stations to airports, the city scale showcases many of the informative layers within the map. Finally, the neighborhood scale shows the most localized layers; notably building footprints. With buildings, pedestrian paths and points of interest all visualized, this scale shows many features of the built environment. 
+
+        </p>
+
+        <div class="gallery">
+
+            <!-- Global scale -->
+            <div class="map-slide active">
+                <img src="img/Global Scene.png"
+                     alt="Global scale">
+                <p class="map-caption">
+                    Global Scale
+                </p>
+            </div>
+
+            <!-- Regional scale -->
+            <div class="map-slide">
+                <img src="img/Regional_Scale.png"
+                     alt="Regional scale">
+                <p class="map-caption">
+                    Regional Scale
+                </p>
+            </div>
+
+            <!-- Urban scale -->
+            <div class="map-slide">
+                <img src="img/Urban_Scale.png"
+                     alt="Urban scale">
+                <p class="map-caption">
+                    Urban Scale
+                </p>
+            </div>
+
+            <!-- Neighborhood scale -->
+            <div class="map-slide">
+                <img src="img/Neighborhood_Scale.png"
+                     alt="Neighborhood scale">
+                <p class="map-caption">
+                    Neighborhood Scale
+                </p>
+            </div>
+
+            <!-- Navigation arrows -->
+            <button class="previous" aria-label="Previous map">
+                &#10094;
+            </button>
+
+            <button class="following" aria-label="Next map">
+                &#10095;
+            </button>
+
+            <!-- Navigation dots -->
+            <div class="indicators">
+                <button class="indicator active" aria-label="Slide 1"></button>
+                <button class="indicator" aria-label="Slide 2"></button>
+                <button class="indicator" aria-label="Slide 3"></button>
+                <button class="indicator" aria-label="Slide 4"></button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Sean Cervenka</p>
+        <p>Geography 572</p>
+    </footer>
+
+
+    <script>
+
+        document.querySelectorAll(".gallery").forEach(gallery => {
+
+            const slides = gallery.querySelectorAll(".map-slide");
+            const dots = gallery.querySelectorAll(".indicator");
+
+            let current = 0;
+
+            function showSlide(index) {
+
+                current = (index + slides.length) % slides.length;
+
+                slides.forEach((slide, i) => {
+                    slide.classList.toggle("active", i === current);
+                });
+
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle("active", i === current);
+                });
+
+            }
+
+            gallery.querySelector(".previous")
+                .addEventListener("click", () => {
+                    showSlide(current - 1);
+                });
+
+            gallery.querySelector(".following")
+                .addEventListener("click", () => {
+                    showSlide(current + 1);
+                });
+
+            dots.forEach((dot, i) => {
+                dot.addEventListener("click", () => {
+                    showSlide(i);
+                });
+            });
+
+            showSlide(0);
+
+        });
+
+    </script>
+
+</body>
+</html>
